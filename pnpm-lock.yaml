@@ -547,8 +547,8 @@ importers:
         specifier: ^9.0.3
         version: 9.1.0
       '@keystonehq/bc-ur-registry':
-        specifier: ^0.7.0
-        version: 0.7.1
+        specifier: ^0.8.1
+        version: 0.8.1
       hdkey:
         specifier: ^2.0.1
         version: 2.1.0
@@ -1611,6 +1611,9 @@ packages:
 
   '@keystonehq/bc-ur-registry@0.7.1':
     resolution: {integrity: sha512-6eVIjNt/P+BmuwcYccbPYVS85473SFNplkqWF/Vb3ePCzLX00tn0WZBO1FGpS4X4nfXtceTfvUeNvQKoTGtXrw==}
+
+  '@keystonehq/bc-ur-registry@0.8.1':
+    resolution: {integrity: sha512-HihSu8hJ3y1aCWZvV0uCTFN61X1/QLOXhAlXZgl2J1dxXVzFk0k7BCl1zYOaf26xFbTv9v9iCkBCMKI4ulGKYg==}
 
   '@keystonehq/hw-app-eth@0.5.0':
     resolution: {integrity: sha512-0Qq3BOg8j/EbEJ81hiGm7em2Jmxk6QEdnN+HNtMCSq5Ce6YSmz/TNyL67ygE6LHW5i42zkB34U3JL0OSJH64Fw==}
@@ -5897,6 +5900,12 @@ snapshots:
       tslib: 2.8.1
 
   '@keystonehq/bc-ur-registry@0.7.1':
+    dependencies:
+      '@ngraveio/bc-ur': 1.1.13
+      bs58check: 2.1.2
+      tslib: 2.8.1
+
+  '@keystonehq/bc-ur-registry@0.8.1':
     dependencies:
       '@ngraveio/bc-ur': 1.1.13
       bs58check: 2.1.2
